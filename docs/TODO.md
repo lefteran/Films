@@ -94,7 +94,8 @@ next. Update this file as work lands; see [`architecture.md`](architecture.md) f
 - [x] Create [`scripts/patch_durations.py`](../scripts/patch_durations.py) to backfill missing `duration_minutes` for movies with an `imdb_id`
 - [x] Create [`scripts/patch_incomplete_credits.py`](../scripts/patch_incomplete_credits.py) to fix incomplete actor/director credits listed in `temp/incomplete_credits.json`
 - [x] Create [`scripts/enrich_genres_subgenres.py`](../scripts/enrich_genres_subgenres.py) to enrich movies with official TMDB `genres` and curated `subgenres` into `movies_enriched.json`
-- [x] Document both workflows in [`architecture.md`](architecture.md) §3.8–3.9 and genre/poster/duration/credit backfills in §3.10–3.15
+- [x] Create [`scripts/find_duplicates.py`](../scripts/find_duplicates.py) to detect duplicate movies and export them to `temp/duplicates.csv`
+- [x] Document both workflows in [`architecture.md`](architecture.md) §3.8–3.9 and genre/poster/duration/credit/duplicate scripts in §3.10–3.16
 - [ ] Run the credit, AI synopsis, and genre patchers against the real data and spot-check updated records
 
 ---

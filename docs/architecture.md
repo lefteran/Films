@@ -315,6 +315,10 @@ Enriches `data/movies_lite.json` without modifying the source file:
 3. Extracts official `genres` and maps `keywords.keywords` against a curated `SUBGENRE_WHITELIST` into `subgenres`.
 4. Writes the full enriched array with 2-space indentation to `movies_enriched.json` (saving progressively every 50 movies), keeping `genres: []` and `subgenres: []` when a movie is not found.
 
+### 3.16 Duplicate detection (`scripts/find_duplicates.py`)
+
+Scans `data/movies_lite.json` and groups duplicate entries using Union-Find across `imdb_id`, `tmdb_id`, and normalized `(original_title, year)`, writing the grouped matches (`group_id`, `match_on`, `imdb_id`, `title`, `year`, `shelf_id`) to `temp/duplicates.csv`.
+
 ---
 
 ## 4. Phase 2 — Frontend Application

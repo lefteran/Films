@@ -1,0 +1,2273 @@
+[
+  {
+    "match_on": [
+      "imdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R192",
+        "original_title": "Desperado",
+        "greek_title": "Ντεσπεράντο",
+        "imdb_id": "tt0112851",
+        "year": 1995
+      },
+      {
+        "shelf_id": "U058",
+        "original_title": "Desperado",
+        "greek_title": "アディオス・デスペラード　危険な賭け",
+        "imdb_id": "tt0112851",
+        "year": 1996
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "A112",
+        "original_title": "October",
+        "greek_title": "Οκτώβρης",
+        "imdb_id": "tt0018217",
+        "year": 1927
+      },
+      {
+        "shelf_id": "N117 HD",
+        "original_title": "October",
+        "greek_title": "Οκτώβρης",
+        "imdb_id": "tt0018217",
+        "year": 1927
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "A139",
+        "original_title": "The Battle of Algiers",
+        "greek_title": "Η Μάχη Του Αλγερίου",
+        "imdb_id": "tt0058946",
+        "year": 1966
+      },
+      {
+        "shelf_id": "A139a",
+        "original_title": "The Battle of Algiers",
+        "greek_title": "Η Μάχη Του Αλγερίου",
+        "imdb_id": "tt0058946",
+        "year": 1965
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "B001",
+        "original_title": "The good, the bad and the ugly",
+        "greek_title": "Ο Καλός, ο Κακός και ο Άσχημος",
+        "imdb_id": "tt0060196",
+        "year": 1966
+      },
+      {
+        "shelf_id": "B001*",
+        "original_title": "The good, the bad and the ugly (GR)",
+        "greek_title": "Ο Καλός, ο Κακός και ο Άσχημος",
+        "imdb_id": "tt0060196",
+        "year": 1966
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "B016",
+        "original_title": "Metropolis",
+        "greek_title": "Μετρόπολις",
+        "imdb_id": "tt0017136",
+        "year": 1927
+      },
+      {
+        "shelf_id": "T286",
+        "original_title": "Metropolis C Colorized & Remastered 4K",
+        "greek_title": null,
+        "imdb_id": "tt0017136",
+        "year": 1927
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "B041",
+        "original_title": "Fun in Acapulco",
+        "greek_title": "Fun in Acapulco",
+        "imdb_id": "tt0057083",
+        "year": 1963
+      },
+      {
+        "shelf_id": "P039",
+        "original_title": "Fun in Acapulco",
+        "greek_title": "Fun in Acapulco",
+        "imdb_id": "tt0057083",
+        "year": 1963
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "C030a,X161",
+        "original_title": "Ο θίασος",
+        "greek_title": "Ο θίασος",
+        "imdb_id": "tt0073800",
+        "year": 1975
+      },
+      {
+        "shelf_id": "X161,C030a",
+        "original_title": "Ο θίασος",
+        "greek_title": "Ο θίασος",
+        "imdb_id": "tt0073800",
+        "year": 1975
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "C038a",
+        "original_title": "Trainspotting",
+        "greek_title": "Trainspotting",
+        "imdb_id": "tt0117951",
+        "year": 1996
+      },
+      {
+        "shelf_id": "M291",
+        "original_title": "Trainspotting",
+        "greek_title": "Trainspotting",
+        "imdb_id": "tt0117951",
+        "year": 1996
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "C064a",
+        "original_title": "The colour of money",
+        "greek_title": "Το Χρώμα του Χρήματος",
+        "imdb_id": "tt0090863",
+        "year": 1986
+      },
+      {
+        "shelf_id": "M194",
+        "original_title": "The Color of Money",
+        "greek_title": "Το Χρώμα του Χρήματος",
+        "imdb_id": "tt0090863",
+        "year": 1986
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "C088",
+        "original_title": "Τεντέν,  Ο ναός του Ήλιου",
+        "greek_title": "Ο Τεν Τεν και ο ναός του ήλιου",
+        "imdb_id": null,
+        "year": null
+      },
+      {
+        "shelf_id": "C090",
+        "original_title": "Ο Τεντέν & οι Πίκαρος",
+        "greek_title": "Ο Τεν Τεν και ο ναός του ήλιου",
+        "imdb_id": null,
+        "year": null
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 3,
+    "movies": [
+      {
+        "shelf_id": "C094",
+        "original_title": "Τεντέν, Το μυστικό του Μονόκερου",
+        "greek_title": "Οι Περιπέτειες του Τεν Τεν: Το Μυστικό του Μονόκερου",
+        "imdb_id": null,
+        "year": null
+      },
+      {
+        "shelf_id": "H054",
+        "original_title": "The Adventures of Tintin",
+        "greek_title": "Οι Περιπέτειες του Τεν Τεν: Το Μυστικό του Μονόκερου",
+        "imdb_id": "tt0983193",
+        "year": 2011
+      },
+      {
+        "shelf_id": "L084",
+        "original_title": "The Adventures of Tintin",
+        "greek_title": "Οι Περιπέτειες του Τεν Τεν: Το Μυστικό του Μονόκερου",
+        "imdb_id": "tt0983193",
+        "year": 2011
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "C150b E067",
+        "original_title": "The Cabaret",
+        "greek_title": "Καμπαρέ",
+        "imdb_id": "tt0068327",
+        "year": 1972
+      },
+      {
+        "shelf_id": "L127",
+        "original_title": "The Cabaret",
+        "greek_title": "Καμπαρέ",
+        "imdb_id": "tt0068327",
+        "year": 1972
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "D011, Z40",
+        "original_title": "Pickpocket",
+        "greek_title": "Pickpocket",
+        "imdb_id": "tt0053168",
+        "year": 1959
+      },
+      {
+        "shelf_id": "Z040, D011",
+        "original_title": "Pickpocket (GR)",
+        "greek_title": "Pickpocket",
+        "imdb_id": "tt0053168",
+        "year": 1959
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "D030",
+        "original_title": "In the Valley of Elah",
+        "greek_title": "Στην Κοιλάδα του Ηλά",
+        "imdb_id": "tt0478134",
+        "year": 2007
+      },
+      {
+        "shelf_id": "S051",
+        "original_title": "In the Valley of Elah",
+        "greek_title": "Στην Κοιλάδα του Ηλά",
+        "imdb_id": "tt0478134",
+        "year": 2007
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "D050",
+        "original_title": "Toy Story 1 GR",
+        "greek_title": "Η Ιστορία των Παιχνιδιών",
+        "imdb_id": "tt0114709",
+        "year": 1995
+      },
+      {
+        "shelf_id": "Z042",
+        "original_title": "Toy Story 1",
+        "greek_title": "Η Ιστορία των Παιχνιδιών",
+        "imdb_id": "tt0114709",
+        "year": 1995
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "E086",
+        "original_title": "Ivan Groznyy I + II",
+        "greek_title": "Ιβάν ο Τρομερός, Μέρος 1",
+        "imdb_id": "tt0037824",
+        "year": 1944
+      },
+      {
+        "shelf_id": "E086a",
+        "original_title": "Ivan Groznyy I + II",
+        "greek_title": "Ιβάν ο Τρομερός, Μέρος 1",
+        "imdb_id": "tt0037824",
+        "year": 1944
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "E092",
+        "original_title": "Casino Royale",
+        "greek_title": "Καζίνο Ρουαγιάλ",
+        "imdb_id": "tt0061452",
+        "year": 2006
+      },
+      {
+        "shelf_id": "P265",
+        "original_title": "Casino Royale",
+        "greek_title": "Καζίνο Ρουαγιάλ",
+        "imdb_id": "tt0061452",
+        "year": 1967
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "E160",
+        "original_title": "Don't Look Now",
+        "greek_title": "Μετά τα Μεσάνυχτα",
+        "imdb_id": "tt0069995",
+        "year": 1973
+      },
+      {
+        "shelf_id": "E160",
+        "original_title": "Don't Look Now",
+        "greek_title": "Μετά τα Μεσάνυχτα",
+        "imdb_id": "tt0069995",
+        "year": 1973
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "H005",
+        "original_title": "The Bourne Legacy",
+        "greek_title": "Η Κληρονομιά του Μπορν",
+        "imdb_id": "tt1194173",
+        "year": 2012
+      },
+      {
+        "shelf_id": "H005a",
+        "original_title": "The Bourne Legacy",
+        "greek_title": "Η Κληρονομιά του Μπορν",
+        "imdb_id": "tt1194173",
+        "year": 2012
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "H025",
+        "original_title": "Sophie's Choice ( I )",
+        "greek_title": "Η Επιλογή της Σόφι",
+        "imdb_id": "tt0084707",
+        "year": 1982
+      },
+      {
+        "shelf_id": "H026",
+        "original_title": "Sophie's Choice ( IΙ )",
+        "greek_title": "Η Επιλογή της Σόφι",
+        "imdb_id": "tt0084707",
+        "year": 1982
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "H032",
+        "original_title": "Της κακομοίρας",
+        "greek_title": "Της Κακομοίρας",
+        "imdb_id": "tt0197042",
+        "year": 1963
+      },
+      {
+        "shelf_id": "N…. Επιχρ",
+        "original_title": "Της κακομοίρας",
+        "greek_title": "Της Κακομοίρας",
+        "imdb_id": "tt0197042",
+        "year": 1963
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "H078",
+        "original_title": "Τζο ο τρομερός",
+        "greek_title": "Τζο, ο Τρομερός",
+        "imdb_id": "tt0126978",
+        "year": 1955
+      },
+      {
+        "shelf_id": "S021",
+        "original_title": "Τζο ο τρομερός",
+        "greek_title": null,
+        "imdb_id": "tt0126978",
+        "year": 1955
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "K087",
+        "original_title": "Puss in Boots",
+        "greek_title": "Γάτος Σπιρουνάτος",
+        "imdb_id": "tt0448694",
+        "year": 2011
+      },
+      {
+        "shelf_id": "S119",
+        "original_title": "Puss in Boots",
+        "greek_title": "Γάτος Σπιρουνάτος",
+        "imdb_id": "tt0448694",
+        "year": 2011
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "K152",
+        "original_title": "Summer Holiday",
+        "greek_title": "Summer Holiday",
+        "imdb_id": "tt0057541",
+        "year": 1963
+      },
+      {
+        "shelf_id": "K152a",
+        "original_title": "Summer holidays",
+        "greek_title": null,
+        "imdb_id": "tt0057541",
+        "year": 1963
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "L003a",
+        "original_title": "The Boy in the Striped Pyjamas (short)",
+        "greek_title": "Το Αγόρι Πίσω από το Συρματόπλεγμα",
+        "imdb_id": "tt0914798",
+        "year": 2008
+      },
+      {
+        "shelf_id": "M278",
+        "original_title": "The Boy in the Striped Pyjamas (full)",
+        "greek_title": "Το Αγόρι Πίσω από το Συρματόπλεγμα",
+        "imdb_id": "tt0914798",
+        "year": 2007
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "L006",
+        "original_title": "The Nazis: A Warning from History (1)",
+        "greek_title": null,
+        "imdb_id": "tt0207907",
+        "year": 1997
+      },
+      {
+        "shelf_id": "L007",
+        "original_title": "The Nazis: A Warning from History (3)",
+        "greek_title": null,
+        "imdb_id": "tt0207907",
+        "year": 1997
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "L032d",
+        "original_title": "Momma Don't Allow",
+        "greek_title": "Momma Don't Allow",
+        "imdb_id": "tt0263758",
+        "year": 1955
+      },
+      {
+        "shelf_id": "L032d",
+        "original_title": "Momma Don't Allow",
+        "greek_title": "Momma Don't Allow",
+        "imdb_id": "tt0263758",
+        "year": 1955
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "L033",
+        "original_title": "Κυριακάτικο ξύπνημα",
+        "greek_title": "Κυριακάτικο Ξύπνημα",
+        "imdb_id": "tt0139413",
+        "year": 1954
+      },
+      {
+        "shelf_id": "N083",
+        "original_title": "Κυριακάτικο ξύπνημα",
+        "greek_title": "Κυριακάτικο Ξύπνημα",
+        "imdb_id": "tt0139413",
+        "year": 1956
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "L060a",
+        "original_title": "La rabbia",
+        "greek_title": "Η Οργή",
+        "imdb_id": "tt0057442",
+        "year": 1964
+      },
+      {
+        "shelf_id": "L060b",
+        "original_title": "La rabbia",
+        "greek_title": "Η Οργή",
+        "imdb_id": "tt0057442",
+        "year": 1963
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "L087a",
+        "original_title": "Par dela les nuages",
+        "greek_title": "Πέρα Από Τα Σύννεφα",
+        "imdb_id": "tt0114086",
+        "year": 1995
+      },
+      {
+        "shelf_id": "L087b",
+        "original_title": "Par dela les nuages",
+        "greek_title": "Πέρα Από Τα Σύννεφα",
+        "imdb_id": "tt0114086",
+        "year": 1995
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "L119",
+        "original_title": "L'exercice de l'État",
+        "greek_title": "Ο Υπουργός",
+        "imdb_id": "tt1781843",
+        "year": 2011
+      },
+      {
+        "shelf_id": "S241",
+        "original_title": "L'exercice de l'État (The minister)",
+        "greek_title": null,
+        "imdb_id": "tt1781843",
+        "year": 2011
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "L140",
+        "original_title": "Καλή πατρίδα σύντροφε",
+        "greek_title": "Καλή πατρίδα, σύντροφε",
+        "imdb_id": "tt0263517",
+        "year": 1986
+      },
+      {
+        "shelf_id": "T166",
+        "original_title": "Comrades",
+        "greek_title": "Καλή πατρίδα, σύντροφε",
+        "imdb_id": "tt0263517",
+        "year": 1986
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "L165",
+        "original_title": "Εκατό ώρες του Μάη",
+        "greek_title": "Εκατό ώρες του Μάη",
+        "imdb_id": "tt1068236",
+        "year": 1963
+      },
+      {
+        "shelf_id": "M242",
+        "original_title": "100 ΩΡΕΣ ΤΟΥ ΜΑΗ",
+        "greek_title": "Εκατό ώρες του Μάη",
+        "imdb_id": "tt1068236",
+        "year": 1963
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "L176",
+        "original_title": "Tirez sur le pianiste",
+        "greek_title": "Tirez sur le pianiste",
+        "imdb_id": "tt0054389",
+        "year": 1960
+      },
+      {
+        "shelf_id": "U024",
+        "original_title": "Tirez sur le pianiste",
+        "greek_title": "Tirez sur le pianiste",
+        "imdb_id": "tt0054389",
+        "year": 1960
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "M003",
+        "original_title": "Valkyrie",
+        "greek_title": "Επιχείρηση Βαλκυρία",
+        "imdb_id": "tt0985699",
+        "year": 2008
+      },
+      {
+        "shelf_id": "Z060",
+        "original_title": "Valkyrie",
+        "greek_title": "Επιχείρηση Βαλκυρία",
+        "imdb_id": "tt0985699",
+        "year": 2008
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "M035",
+        "original_title": "Poor Cow",
+        "greek_title": "Poor Cow",
+        "imdb_id": "tt0062141",
+        "year": 1967
+      },
+      {
+        "shelf_id": "R038",
+        "original_title": "Poor Cow",
+        "greek_title": "Poor Cow",
+        "imdb_id": "tt0062141",
+        "year": 1967
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "M099",
+        "original_title": "American Graffiti",
+        "greek_title": "Νεανικά Συνθήματα",
+        "imdb_id": "tt0069704",
+        "year": 1973
+      },
+      {
+        "shelf_id": "X160",
+        "original_title": "American graffiti",
+        "greek_title": "Νεανικά Συνθήματα",
+        "imdb_id": "tt0069704",
+        "year": 1973
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "M123",
+        "original_title": "Diarios de motocicleta",
+        "greek_title": "Ημερολόγια Μοτοσικλέτας",
+        "imdb_id": "tt0318462",
+        "year": 2004
+      },
+      {
+        "shelf_id": "M124",
+        "original_title": "El secreto de sus ojos",
+        "greek_title": "Ημερολόγια Μοτοσικλέτας",
+        "imdb_id": "tt0318462",
+        "year": 2009
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "M129",
+        "original_title": "Nixon",
+        "greek_title": "Nixon",
+        "imdb_id": "tt0113987",
+        "year": 1995
+      },
+      {
+        "shelf_id": "M129A",
+        "original_title": "Nixon",
+        "greek_title": "Nixon",
+        "imdb_id": "tt0113987",
+        "year": 1995
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "M188",
+        "original_title": "Enigma",
+        "greek_title": "Enigma",
+        "imdb_id": "tt0157583",
+        "year": 2001
+      },
+      {
+        "shelf_id": "R049",
+        "original_title": "Enigma",
+        "greek_title": "Enigma",
+        "imdb_id": "tt0157583",
+        "year": 2001
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "M191",
+        "original_title": "Sunshine Cleaning",
+        "greek_title": "Conspiracy",
+        "imdb_id": "tt0266425",
+        "year": 2008
+      },
+      {
+        "shelf_id": "M208",
+        "original_title": "Conspiracy",
+        "greek_title": "Conspiracy",
+        "imdb_id": "tt0266425",
+        "year": 2001
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "M232",
+        "original_title": "Trumbo",
+        "greek_title": "Trumbo: Ο Πιο Γνωστός Άγνωστος Σεναριογράφος του Χόλιγουντ",
+        "imdb_id": "tt3203606",
+        "year": 2015
+      },
+      {
+        "shelf_id": "M232a",
+        "original_title": "Trumbo",
+        "greek_title": "Trumbo: Ο Πιο Γνωστός Άγνωστος Σεναριογράφος του Χόλιγουντ",
+        "imdb_id": "tt3203606",
+        "year": 2015
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "M239",
+        "original_title": "Little prince",
+        "greek_title": "Ο Μικρός Πρίγκιπας",
+        "imdb_id": "tt1754656",
+        "year": 2015
+      },
+      {
+        "shelf_id": "T304",
+        "original_title": "Le petit prince",
+        "greek_title": "Ο Μικρός Πρίγκιπας",
+        "imdb_id": "tt1754656",
+        "year": 2015
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "M282",
+        "original_title": "Hachi: A Dog's Tale",
+        "greek_title": "Hachiko: Η Ιστορία ενός Σκύλου",
+        "imdb_id": "tt1028532",
+        "year": 2009
+      },
+      {
+        "shelf_id": "S289",
+        "original_title": "Hachico: A Dog's Tale",
+        "greek_title": null,
+        "imdb_id": "tt1028532",
+        "year": 2009
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "N002",
+        "original_title": "Efter brylluppet  -   After the wedding",
+        "greek_title": "Μετά το Γάμο",
+        "imdb_id": "tt0457655",
+        "year": 2006
+      },
+      {
+        "shelf_id": "S160",
+        "original_title": "Efter brylluppet",
+        "greek_title": "Μετά το Γάμο",
+        "imdb_id": "tt0457655",
+        "year": 2006
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "N003",
+        "original_title": "Fargo",
+        "greek_title": "Φάργκο",
+        "imdb_id": "tt0116282",
+        "year": 1996
+      },
+      {
+        "shelf_id": "N045",
+        "original_title": "Fargo",
+        "greek_title": "Φάργκο",
+        "imdb_id": "tt0116282",
+        "year": 1996
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "N056",
+        "original_title": "Performance",
+        "greek_title": "Performance.",
+        "imdb_id": "tt0066214",
+        "year": 1970
+      },
+      {
+        "shelf_id": "R100",
+        "original_title": "Performance",
+        "greek_title": "Performance.",
+        "imdb_id": "tt0066214",
+        "year": 1970
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "N057",
+        "original_title": "The Fisher King",
+        "greek_title": "Ο Βασιλιάς της Μοναξιάς",
+        "imdb_id": "tt0101889",
+        "year": 1991
+      },
+      {
+        "shelf_id": "R101",
+        "original_title": "The Fisher King",
+        "greek_title": "Ο Βασιλιάς της Μοναξιάς",
+        "imdb_id": "tt0101889",
+        "year": 1991
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "N088",
+        "original_title": "Festen",
+        "greek_title": "Οικογενειακή γιορτή",
+        "imdb_id": "tt0154420",
+        "year": 1998
+      },
+      {
+        "shelf_id": "N088a",
+        "original_title": "Festen",
+        "greek_title": "Οικογενειακή γιορτή",
+        "imdb_id": "tt0154420",
+        "year": 1998
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "N113",
+        "original_title": "The Butler",
+        "greek_title": "Ο Μπάτλερ",
+        "imdb_id": "tt1327773",
+        "year": 2013
+      },
+      {
+        "shelf_id": "S297",
+        "original_title": "The Butler",
+        "greek_title": "Ο Μπάτλερ",
+        "imdb_id": "tt1327773",
+        "year": 2013
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "N140",
+        "original_title": "The Diamond Arm",
+        "greek_title": "Бриллиантовая рука",
+        "imdb_id": "tt0062759",
+        "year": 1969
+      },
+      {
+        "shelf_id": "T131",
+        "original_title": "Diamond arm",
+        "greek_title": "Бриллиантовая рука",
+        "imdb_id": "tt0062759",
+        "year": 1969
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "N141 EN",
+        "original_title": "Il n'y a pas de fumée sans feu",
+        "greek_title": "Il n'y a pas de fumée sans feu",
+        "imdb_id": "tt0068730",
+        "year": 1973
+      },
+      {
+        "shelf_id": "N141 GR",
+        "original_title": "Il n'y a pas de fumée sans feu",
+        "greek_title": "Il n'y a pas de fumée sans feu",
+        "imdb_id": "tt0068730",
+        "year": 1973
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "N160",
+        "original_title": "El botón de nácar",
+        "greek_title": "Το Μαργαριταρένιο Κουμπί",
+        "imdb_id": "tt4377864",
+        "year": 2015
+      },
+      {
+        "shelf_id": "P028",
+        "original_title": "Nostalgia for the light",
+        "greek_title": "Το Μαργαριταρένιο Κουμπί",
+        "imdb_id": "tt4377864",
+        "year": 2015
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "N181",
+        "original_title": "Palikari: O Luis Tikas kai i sfagi tou Ludlow",
+        "greek_title": "Παλικάρι: Ο Λούης Τίκας και η σφαγή του Λάντλοου",
+        "imdb_id": "tt3686202",
+        "year": 2014
+      },
+      {
+        "shelf_id": "T040",
+        "original_title": "Palikari: Ο Λούης Τίκας και η σφαγή του Ludlow",
+        "greek_title": "Παλικάρι: Ο Λούης Τίκας και η σφαγή του Λάντλοου",
+        "imdb_id": "tt3686202",
+        "year": 2014
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "N195",
+        "original_title": "20th Century Women",
+        "greek_title": "Καταπληκτικές Γυναίκες",
+        "imdb_id": "tt4385888",
+        "year": 2016
+      },
+      {
+        "shelf_id": "N196",
+        "original_title": "À bras ouverts",
+        "greek_title": "Καταπληκτικές Γυναίκες",
+        "imdb_id": "tt4385888",
+        "year": 2017
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "P046",
+        "original_title": "L'homme qu'on aimait trop",
+        "greek_title": "Ο Άνδρας που Αγαπήθηκε Πολύ",
+        "imdb_id": "tt2929890",
+        "year": 2014
+      },
+      {
+        "shelf_id": "S146",
+        "original_title": "In the name of my daughter",
+        "greek_title": "Ο Άνδρας που Αγαπήθηκε Πολύ",
+        "imdb_id": "tt2929890",
+        "year": 2014
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "P084",
+        "original_title": "Στοργή στο λαό",
+        "greek_title": "Στοργή στο λαό",
+        "imdb_id": "tt3686230",
+        "year": "TV M"
+      },
+      {
+        "shelf_id": "S076",
+        "original_title": "Στοργή στο λαό",
+        "greek_title": "Στοργή στο λαό",
+        "imdb_id": "tt3686230",
+        "year": "TV M"
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 3,
+    "movies": [
+      {
+        "shelf_id": "P088",
+        "original_title": "New York Stories 1",
+        "greek_title": "New York Stories",
+        "imdb_id": "tt0097965",
+        "year": 1989
+      },
+      {
+        "shelf_id": "P089",
+        "original_title": "New York Stories 2",
+        "greek_title": "New York Stories",
+        "imdb_id": "tt0097965",
+        "year": 1989
+      },
+      {
+        "shelf_id": "P090",
+        "original_title": "New York Stories 3",
+        "greek_title": "New York Stories",
+        "imdb_id": "tt0097965",
+        "year": 1989
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "P170",
+        "original_title": "Hacksaw Ridge",
+        "greek_title": "Αντιρρησίας Συνείδησης",
+        "imdb_id": "tt2119532",
+        "year": 2016
+      },
+      {
+        "shelf_id": "S268",
+        "original_title": "Hacksaw Ridge",
+        "greek_title": "Αντιρρησίας Συνείδησης",
+        "imdb_id": "tt2119532",
+        "year": 2016
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "P263",
+        "original_title": "Druk",
+        "greek_title": "Άσπρο Πάτο",
+        "imdb_id": "tt10288566",
+        "year": 2020
+      },
+      {
+        "shelf_id": "S231",
+        "original_title": "Another round (Druk)",
+        "greek_title": "Άσπρο Πάτο",
+        "imdb_id": "tt10288566",
+        "year": 2020
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "P280",
+        "original_title": "There is a Girl in My Soup",
+        "greek_title": null,
+        "imdb_id": "tt0066449",
+        "year": 1970
+      },
+      {
+        "shelf_id": "T058",
+        "original_title": "There's a Girl in My Soup",
+        "greek_title": "Ένα Κορίτσι στο Πιάτο μου",
+        "imdb_id": "tt0066449",
+        "year": 1970
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R025",
+        "original_title": "Wonder Wheel",
+        "greek_title": "Wonder Wheel",
+        "imdb_id": "tt5825380",
+        "year": 2017
+      },
+      {
+        "shelf_id": "S167a",
+        "original_title": "Wonder Wheel",
+        "greek_title": "Wonder Wheel",
+        "imdb_id": "tt5825380",
+        "year": 2017
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R051",
+        "original_title": "La odisea de los giles",
+        "greek_title": "Ηρωικά Χαμένοι",
+        "imdb_id": "tt10384744",
+        "year": 2019
+      },
+      {
+        "shelf_id": "T118",
+        "original_title": "HEROIC LOSERS    -   La odisea de los giles",
+        "greek_title": "Ηρωικά Χαμένοι",
+        "imdb_id": "tt10384744",
+        "year": 2019
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R060",
+        "original_title": "Rififi à Tokyo",
+        "greek_title": "Rififi à Tokyo",
+        "imdb_id": "tt0055935",
+        "year": 1963
+      },
+      {
+        "shelf_id": "T119",
+        "original_title": "Rififi A Tokyo",
+        "greek_title": "Rififi à Tokyo",
+        "imdb_id": "tt0055935",
+        "year": 1963
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R064",
+        "original_title": "Le locataire",
+        "greek_title": "Ο Ενοικος",
+        "imdb_id": "tt0074811",
+        "year": 1976
+      },
+      {
+        "shelf_id": "T066",
+        "original_title": "Le locataire - The tenant",
+        "greek_title": "Ο Ενοικος",
+        "imdb_id": "tt0074811",
+        "year": 1976
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R068",
+        "original_title": "Ocean's Eleven (1960)",
+        "greek_title": null,
+        "imdb_id": "tt0054135",
+        "year": 1960
+      },
+      {
+        "shelf_id": "T055",
+        "original_title": "Ocean's Eleven (1960)",
+        "greek_title": null,
+        "imdb_id": "tt0054135",
+        "year": 1960
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R083",
+        "original_title": "Angels with Dirty Faces",
+        "greek_title": "Angels with Dirty Faces",
+        "imdb_id": "tt0029870",
+        "year": 1938
+      },
+      {
+        "shelf_id": "T292",
+        "original_title": "Angels with Dirty Faces",
+        "greek_title": "Angels with Dirty Faces",
+        "imdb_id": "tt0029870",
+        "year": 1938
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R113",
+        "original_title": "Happy end",
+        "greek_title": "Happy End",
+        "imdb_id": "tt5304464",
+        "year": 2017
+      },
+      {
+        "shelf_id": "R113b",
+        "original_title": "Happy end",
+        "greek_title": "Happy End",
+        "imdb_id": "tt5304464",
+        "year": 2017
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R234",
+        "original_title": "21 (Twenty one)",
+        "greek_title": null,
+        "imdb_id": "tt0478087",
+        "year": 2008
+      },
+      {
+        "shelf_id": "T093",
+        "original_title": "21 Twenty one",
+        "greek_title": null,
+        "imdb_id": "tt0478087",
+        "year": 2008
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R241",
+        "original_title": "American Animals",
+        "greek_title": "Μια Αμερικάνικη Ληστεία",
+        "imdb_id": "tt6212478",
+        "year": 2018
+      },
+      {
+        "shelf_id": "S003",
+        "original_title": "American Animals",
+        "greek_title": "Μια Αμερικάνικη Ληστεία",
+        "imdb_id": "tt6212478",
+        "year": 2018
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R242",
+        "original_title": "Candelaria",
+        "greek_title": null,
+        "imdb_id": "tt7264116",
+        "year": 2017
+      },
+      {
+        "shelf_id": "S004",
+        "original_title": "Candelaria",
+        "greek_title": null,
+        "imdb_id": "tt7264116",
+        "year": 2017
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R243",
+        "original_title": "Hampstead",
+        "greek_title": "Απροσδόκητος Έρωτας",
+        "imdb_id": "tt5153236",
+        "year": 2017
+      },
+      {
+        "shelf_id": "S008",
+        "original_title": "Hampstead",
+        "greek_title": "Απροσδόκητος Έρωτας",
+        "imdb_id": "tt5153236",
+        "year": 2017
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R245",
+        "original_title": "Camino a La Paz",
+        "greek_title": "Ο Δρόμος Για Το Λα Παζ",
+        "imdb_id": "tt3686990",
+        "year": 2015
+      },
+      {
+        "shelf_id": "S015",
+        "original_title": "Camino a La Paz - The Road to La Paz",
+        "greek_title": null,
+        "imdb_id": "tt3686990",
+        "year": 2015
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R246",
+        "original_title": "Un singe en hiver",
+        "greek_title": "Οι Δυο Αλήτες",
+        "imdb_id": "tt0056636",
+        "year": 1962
+      },
+      {
+        "shelf_id": "S016",
+        "original_title": "Un singe en hiver - A Monkey in Winter",
+        "greek_title": "Οι Δυο Αλήτες",
+        "imdb_id": "tt0056636",
+        "year": 1962
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R250",
+        "original_title": "Finding Forrester",
+        "greek_title": "Ανακαλύπτοντας τον Φόρεστερ",
+        "imdb_id": "tt0181536",
+        "year": 2000
+      },
+      {
+        "shelf_id": "S007",
+        "original_title": "Finding Forrester",
+        "greek_title": "Ανακαλύπτοντας τον Φόρεστερ",
+        "imdb_id": "tt0181536",
+        "year": 2000
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R251",
+        "original_title": "Sweet Dreams",
+        "greek_title": "Τα Ονειρα μιας Γυναίκας",
+        "imdb_id": "tt0090110",
+        "year": 1985
+      },
+      {
+        "shelf_id": "S012",
+        "original_title": "Sweet Dreams",
+        "greek_title": "Τα Ονειρα μιας Γυναίκας",
+        "imdb_id": "tt0090110",
+        "year": 1985
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R252",
+        "original_title": "Pane, amore e gelosia",
+        "greek_title": "Ψωμί, Έρωτας και Ζήλεια",
+        "imdb_id": "tt0047327",
+        "year": 1954
+      },
+      {
+        "shelf_id": "T172",
+        "original_title": "Pane, amore e gelosia - Frisky",
+        "greek_title": "Ψωμί, Έρωτας και Ζήλεια",
+        "imdb_id": "tt0047327",
+        "year": 1954
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R262",
+        "original_title": "Girl with the dragon tattoo 2 (Svensk)",
+        "greek_title": null,
+        "imdb_id": "tt1216487",
+        "year": 2009
+      },
+      {
+        "shelf_id": "T290",
+        "original_title": "Millenium 2      Flickan som lekte med elden",
+        "greek_title": "Το Κορίτσι Που Έπαιζε με τη Φωτιά",
+        "imdb_id": "tt1216487",
+        "year": 2009
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "R282",
+        "original_title": "The Social Network",
+        "greek_title": "The Social Network",
+        "imdb_id": "tt1285016",
+        "year": 2010
+      },
+      {
+        "shelf_id": "T233",
+        "original_title": "The Social Network",
+        "greek_title": "The Social Network",
+        "imdb_id": "tt1285016",
+        "year": 2010
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "S085",
+        "original_title": "Triple Cross",
+        "greek_title": "Triple Cross",
+        "imdb_id": "tt0061647",
+        "year": 1966
+      },
+      {
+        "shelf_id": "T330",
+        "original_title": "Triple Cross",
+        "greek_title": null,
+        "imdb_id": "tt0061647",
+        "year": 1967
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 3,
+    "movies": [
+      {
+        "shelf_id": "S128",
+        "original_title": "La cité des enfants perdus",
+        "greek_title": "Η Πόλη των Χαμένων Παιδιών",
+        "imdb_id": "tt0112682",
+        "year": 1995
+      },
+      {
+        "shelf_id": "T111",
+        "original_title": "La cité des enfants perdus",
+        "greek_title": "Η Πόλη των Χαμένων Παιδιών",
+        "imdb_id": "tt0112682",
+        "year": 1995
+      },
+      {
+        "shelf_id": "U060",
+        "original_title": "The City of Lost Children",
+        "greek_title": "Η Πόλη των Χαμένων Παιδιών",
+        "imdb_id": "tt0112682",
+        "year": 1995
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "S133",
+        "original_title": "Τα χρόνια της μεγάλης ζέστης",
+        "greek_title": null,
+        "imdb_id": "tt0105513",
+        "year": 1991
+      },
+      {
+        "shelf_id": "T219",
+        "original_title": "Τα χρόνια της μεγάλης ζέστης",
+        "greek_title": null,
+        "imdb_id": "tt0105513",
+        "year": 1991
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "S169",
+        "original_title": "45 Years",
+        "greek_title": "45 Χρόνια",
+        "imdb_id": "tt3544082",
+        "year": 2015
+      },
+      {
+        "shelf_id": "S229",
+        "original_title": "45 Years",
+        "greek_title": "45 Χρόνια",
+        "imdb_id": "tt3544082",
+        "year": 2015
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "S172",
+        "original_title": "Before Night Falls",
+        "greek_title": "Before Night Falls",
+        "imdb_id": "tt0247196",
+        "year": 2000
+      },
+      {
+        "shelf_id": "S233",
+        "original_title": "Before Night Falls",
+        "greek_title": "Before Night Falls",
+        "imdb_id": "tt0247196",
+        "year": 2000
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "S192",
+        "original_title": "Le retour du héros",
+        "greek_title": "Καρδιοκατακτητής",
+        "imdb_id": "tt7064498",
+        "year": 2018
+      },
+      {
+        "shelf_id": "S235",
+        "original_title": "Le retour du héros (Return of the Hero)",
+        "greek_title": "Καρδιοκατακτητής",
+        "imdb_id": "tt7064498",
+        "year": 2018
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "S207",
+        "original_title": "Hævnen (In a Better World)",
+        "greek_title": "Ίσως, Αύριο!",
+        "imdb_id": "tt1340107",
+        "year": 2010
+      },
+      {
+        "shelf_id": "S269",
+        "original_title": "Hævnen      -   In A Better World",
+        "greek_title": "Ίσως, Αύριο!",
+        "imdb_id": "tt1340107",
+        "year": 2010
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "S243",
+        "original_title": "Un homme idéal",
+        "greek_title": "Ο Συγγραφέας",
+        "imdb_id": "tt4058500",
+        "year": 2015
+      },
+      {
+        "shelf_id": "T100",
+        "original_title": "Un homme idéal",
+        "greek_title": "Ο Συγγραφέας",
+        "imdb_id": "tt4058500",
+        "year": 2015
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "S249",
+        "original_title": "Mister Roberts",
+        "greek_title": "Mister Roberts",
+        "imdb_id": "tt0048380",
+        "year": 1955
+      },
+      {
+        "shelf_id": "T007",
+        "original_title": "Mister Roberts",
+        "greek_title": "Mister Roberts",
+        "imdb_id": "tt0048380",
+        "year": 1955
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "T033",
+        "original_title": "Naked",
+        "greek_title": "Γυμνός",
+        "imdb_id": "tt0107653",
+        "year": 1993
+      },
+      {
+        "shelf_id": "T349",
+        "original_title": "Naked",
+        "greek_title": "Γυμνός",
+        "imdb_id": "tt0107653",
+        "year": 1993
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "T116",
+        "original_title": "Il cammino della speranza",
+        "greek_title": "Il cammino della speranza",
+        "imdb_id": "tt0042301",
+        "year": 1950
+      },
+      {
+        "shelf_id": "T294",
+        "original_title": "Il Cammino della Speranza",
+        "greek_title": "Il cammino della speranza",
+        "imdb_id": "tt0042301",
+        "year": 1950
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "T215",
+        "original_title": "Revolver",
+        "greek_title": "Επιχείρηση Ρεβόλβερ",
+        "imdb_id": "tt0073626",
+        "year": 1973
+      },
+      {
+        "shelf_id": "T300",
+        "original_title": "Revolver",
+        "greek_title": "Επιχείρηση Ρεβόλβερ",
+        "imdb_id": "tt0073626",
+        "year": 1973
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "X105",
+        "original_title": "Time of the Gypsies",
+        "greek_title": "Ο Καιρός των Τσιγγάνων",
+        "imdb_id": "tt0097223",
+        "year": 1988
+      },
+      {
+        "shelf_id": "X105a",
+        "original_title": "Time of the Gypsies",
+        "greek_title": "Ο Καιρός των Τσιγγάνων",
+        "imdb_id": "tt0097223",
+        "year": 1988
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id",
+      "title+year"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "Z017",
+        "original_title": "O lucky man!",
+        "greek_title": "O Lucky Man!",
+        "imdb_id": "tt0070464",
+        "year": 1973
+      },
+      {
+        "shelf_id": "Z017b",
+        "original_title": "O lucky man!",
+        "greek_title": "O Lucky Man!",
+        "imdb_id": "tt0070464",
+        "year": 1973
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 3,
+    "movies": [
+      {
+        "shelf_id": "Z019",
+        "original_title": "The Dawns Here Are Quiet",
+        "greek_title": "Ήρεμες Ήταν οι Αυγές",
+        "imdb_id": "tt0068161",
+        "year": 1972
+      },
+      {
+        "shelf_id": "Z019a",
+        "original_title": "The Dawns Here Are Quiet (Spanish subs)",
+        "greek_title": "Ήρεμες Ήταν οι Αυγές",
+        "imdb_id": "tt0068161",
+        "year": 1971
+      },
+      {
+        "shelf_id": "Z019b",
+        "original_title": "The Dawns Here Are Quiet (GR TV)",
+        "greek_title": "Ήρεμες Ήταν οι Αυγές",
+        "imdb_id": "tt0068161",
+        "year": 1971
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "Z032",
+        "original_title": "9 dney odnogo goda",
+        "greek_title": "Девять дней одного года",
+        "imdb_id": "tt0054803",
+        "year": 1962
+      },
+      {
+        "shelf_id": "Z032",
+        "original_title": "Nine days of one year",
+        "greek_title": null,
+        "imdb_id": "tt0054803",
+        "year": 1966
+      }
+    ]
+  },
+  {
+    "match_on": [
+      "imdb_id",
+      "tmdb_id"
+    ],
+    "count": 2,
+    "movies": [
+      {
+        "shelf_id": "Z033",
+        "original_title": "Mekhanicheskogo pianino",
+        "greek_title": "Τα Μηχανικά Πιάνα",
+        "imdb_id": "tt0076446",
+        "year": 1977
+      },
+      {
+        "shelf_id": "Z033a",
+        "original_title": "An unfinished piece for mechanical piano",
+        "greek_title": "Τα Μηχανικά Πιάνα",
+        "imdb_id": "tt0076446",
+        "year": 1977
+      }
+    ]
+  }
+]

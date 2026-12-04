@@ -1,0 +1,197 @@
+﻿group_id,match_on,imdb_id,title,year,shelf_id
+1,imdb_id,tt0112851,Desperado,1995,R192
+1,imdb_id,tt0112851,Desperado,1996,U058
+2,imdb_id+tmdb_id+title+year,tt0018217,October,1927,A112
+2,imdb_id+tmdb_id+title+year,tt0018217,October,1927,N117 HD
+3,imdb_id+tmdb_id,tt0058946,The Battle of Algiers,1966,A139
+3,imdb_id+tmdb_id,tt0058946,The Battle of Algiers,1965,A139a
+4,imdb_id+tmdb_id,tt0060196,"The good, the bad and the ugly",1966,B001
+4,imdb_id+tmdb_id,tt0060196,"The good, the bad and the ugly (GR)",1966,B001*
+5,imdb_id,tt0017136,Metropolis,1927,B016
+5,imdb_id,tt0017136,Metropolis C Colorized & Remastered 4K,1927,T286
+6,imdb_id+tmdb_id+title+year,tt0057083,Fun in Acapulco,1963,B041
+6,imdb_id+tmdb_id+title+year,tt0057083,Fun in Acapulco,1963,P039
+7,imdb_id+tmdb_id+title+year,tt0073800,Ο θίασος,1975,"C030a,X161"
+7,imdb_id+tmdb_id+title+year,tt0073800,Ο θίασος,1975,"X161,C030a"
+8,imdb_id+tmdb_id+title+year,tt0117951,Trainspotting,1996,C038a
+8,imdb_id+tmdb_id+title+year,tt0117951,Trainspotting,1996,M291
+9,imdb_id+tmdb_id,tt0090863,The colour of money,1986,C064a
+9,imdb_id+tmdb_id,tt0090863,The Color of Money,1986,M194
+10,tmdb_id,,"Τεντέν,  Ο ναός του Ήλιου",,C088
+10,tmdb_id,,Ο Τεντέν & οι Πίκαρος,,C090
+11,imdb_id+tmdb_id,,"Τεντέν, Το μυστικό του Μονόκερου",,C094
+11,imdb_id+tmdb_id,tt0983193,The Adventures of Tintin,2011,H054
+11,imdb_id+tmdb_id,tt0983193,The Adventures of Tintin,2011,L084
+12,imdb_id+tmdb_id+title+year,tt0068327,The Cabaret,1972,C150b E067
+12,imdb_id+tmdb_id+title+year,tt0068327,The Cabaret,1972,L127
+13,imdb_id+tmdb_id,tt0053168,Pickpocket,1959,"D011, Z40"
+13,imdb_id+tmdb_id,tt0053168,Pickpocket (GR),1959,"Z040, D011"
+14,imdb_id+tmdb_id+title+year,tt0478134,In the Valley of Elah,2007,D030
+14,imdb_id+tmdb_id+title+year,tt0478134,In the Valley of Elah,2007,S051
+15,imdb_id+tmdb_id,tt0114709,Toy Story 1 GR,1995,D050
+15,imdb_id+tmdb_id,tt0114709,Toy Story 1,1995,Z042
+16,imdb_id+tmdb_id+title+year,tt0037824,Ivan Groznyy I + II,1944,E086
+16,imdb_id+tmdb_id+title+year,tt0037824,Ivan Groznyy I + II,1944,E086a
+17,imdb_id+tmdb_id,tt0061452,Casino Royale,2006,E092
+17,imdb_id+tmdb_id,tt0061452,Casino Royale,1967,P265
+18,imdb_id+tmdb_id+title+year,tt0069995,Don't Look Now,1973,E160
+18,imdb_id+tmdb_id+title+year,tt0069995,Don't Look Now,1973,E160
+19,imdb_id+tmdb_id+title+year,tt1194173,The Bourne Legacy,2012,H005
+19,imdb_id+tmdb_id+title+year,tt1194173,The Bourne Legacy,2012,H005a
+20,imdb_id+tmdb_id,tt0084707,Sophie's Choice ( I ),1982,H025
+20,imdb_id+tmdb_id,tt0084707,Sophie's Choice ( IΙ ),1982,H026
+21,imdb_id+tmdb_id+title+year,tt0197042,Της κακομοίρας,1963,H032
+21,imdb_id+tmdb_id+title+year,tt0197042,Της κακομοίρας,1963,N…. Επιχρ
+22,imdb_id+title+year,tt0126978,Τζο ο τρομερός,1955,H078
+22,imdb_id+title+year,tt0126978,Τζο ο τρομερός,1955,S021
+23,imdb_id+tmdb_id+title+year,tt0448694,Puss in Boots,2011,K087
+23,imdb_id+tmdb_id+title+year,tt0448694,Puss in Boots,2011,S119
+24,imdb_id,tt0057541,Summer Holiday,1963,K152
+24,imdb_id,tt0057541,Summer holidays,1963,K152a
+25,imdb_id+tmdb_id,tt0914798,The Boy in the Striped Pyjamas (short),2008,L003a
+25,imdb_id+tmdb_id,tt0914798,The Boy in the Striped Pyjamas (full),2007,M278
+26,imdb_id,tt0207907,The Nazis: A Warning from History (1),1997,L006
+26,imdb_id,tt0207907,The Nazis: A Warning from History (3),1997,L007
+27,imdb_id+tmdb_id+title+year,tt0263758,Momma Don't Allow,1955,L032d
+27,imdb_id+tmdb_id+title+year,tt0263758,Momma Don't Allow,1955,L032d
+28,imdb_id+tmdb_id,tt0139413,Κυριακάτικο ξύπνημα,1954,L033
+28,imdb_id+tmdb_id,tt0139413,Κυριακάτικο ξύπνημα,1956,N083
+29,imdb_id+tmdb_id,tt0057442,La rabbia,1964,L060a
+29,imdb_id+tmdb_id,tt0057442,La rabbia,1963,L060b
+30,imdb_id+tmdb_id+title+year,tt0114086,Par dela les nuages,1995,L087a
+30,imdb_id+tmdb_id+title+year,tt0114086,Par dela les nuages,1995,L087b
+31,imdb_id,tt1781843,L'exercice de l'État,2011,L119
+31,imdb_id,tt1781843,L'exercice de l'État (The minister),2011,S241
+32,imdb_id+tmdb_id,tt0263517,Καλή πατρίδα σύντροφε,1986,L140
+32,imdb_id+tmdb_id,tt0263517,Comrades,1986,T166
+33,imdb_id+tmdb_id,tt1068236,Εκατό ώρες του Μάη,1963,L165
+33,imdb_id+tmdb_id,tt1068236,100 ΩΡΕΣ ΤΟΥ ΜΑΗ,1963,M242
+34,imdb_id+tmdb_id+title+year,tt0054389,Tirez sur le pianiste,1960,L176
+34,imdb_id+tmdb_id+title+year,tt0054389,Tirez sur le pianiste,1960,U024
+35,imdb_id+tmdb_id+title+year,tt0985699,Valkyrie,2008,M003
+35,imdb_id+tmdb_id+title+year,tt0985699,Valkyrie,2008,Z060
+36,imdb_id+tmdb_id+title+year,tt0062141,Poor Cow,1967,M035
+36,imdb_id+tmdb_id+title+year,tt0062141,Poor Cow,1967,R038
+37,imdb_id+tmdb_id+title+year,tt0069704,American Graffiti,1973,M099
+37,imdb_id+tmdb_id+title+year,tt0069704,American graffiti,1973,X160
+38,imdb_id+tmdb_id,tt0318462,Diarios de motocicleta,2004,M123
+38,imdb_id+tmdb_id,tt0318462,El secreto de sus ojos,2009,M124
+39,imdb_id+tmdb_id+title+year,tt0113987,Nixon,1995,M129
+39,imdb_id+tmdb_id+title+year,tt0113987,Nixon,1995,M129A
+40,imdb_id+tmdb_id+title+year,tt0157583,Enigma,2001,M188
+40,imdb_id+tmdb_id+title+year,tt0157583,Enigma,2001,R049
+41,imdb_id+tmdb_id,tt0266425,Sunshine Cleaning,2008,M191
+41,imdb_id+tmdb_id,tt0266425,Conspiracy,2001,M208
+42,imdb_id+tmdb_id+title+year,tt3203606,Trumbo,2015,M232
+42,imdb_id+tmdb_id+title+year,tt3203606,Trumbo,2015,M232a
+43,imdb_id+tmdb_id,tt1754656,Little prince,2015,M239
+43,imdb_id+tmdb_id,tt1754656,Le petit prince,2015,T304
+44,imdb_id,tt1028532,Hachi: A Dog's Tale,2009,M282
+44,imdb_id,tt1028532,Hachico: A Dog's Tale,2009,S289
+45,imdb_id+tmdb_id,tt0457655,Efter brylluppet  -   After the wedding,2006,N002
+45,imdb_id+tmdb_id,tt0457655,Efter brylluppet,2006,S160
+46,imdb_id+tmdb_id+title+year,tt0116282,Fargo,1996,N003
+46,imdb_id+tmdb_id+title+year,tt0116282,Fargo,1996,N045
+47,imdb_id+tmdb_id+title+year,tt0066214,Performance,1970,N056
+47,imdb_id+tmdb_id+title+year,tt0066214,Performance,1970,R100
+48,imdb_id+tmdb_id+title+year,tt0101889,The Fisher King,1991,N057
+48,imdb_id+tmdb_id+title+year,tt0101889,The Fisher King,1991,R101
+49,imdb_id+tmdb_id+title+year,tt0154420,Festen,1998,N088
+49,imdb_id+tmdb_id+title+year,tt0154420,Festen,1998,N088a
+50,imdb_id+tmdb_id+title+year,tt1327773,The Butler,2013,N113
+50,imdb_id+tmdb_id+title+year,tt1327773,The Butler,2013,S297
+51,imdb_id+tmdb_id,tt0062759,The Diamond Arm,1969,N140
+51,imdb_id+tmdb_id,tt0062759,Diamond arm,1969,T131
+52,imdb_id+tmdb_id+title+year,tt0068730,Il n'y a pas de fumée sans feu,1973,N141 EN
+52,imdb_id+tmdb_id+title+year,tt0068730,Il n'y a pas de fumée sans feu,1973,N141 GR
+53,imdb_id+tmdb_id,tt4377864,El botón de nácar,2015,N160
+53,imdb_id+tmdb_id,tt4377864,Nostalgia for the light,2015,P028
+54,imdb_id+tmdb_id,tt3686202,Palikari: O Luis Tikas kai i sfagi tou Ludlow,2014,N181
+54,imdb_id+tmdb_id,tt3686202,Palikari: Ο Λούης Τίκας και η σφαγή του Ludlow,2014,T040
+55,imdb_id+tmdb_id,tt4385888,20th Century Women,2016,N195
+55,imdb_id+tmdb_id,tt4385888,À bras ouverts,2017,N196
+56,imdb_id+tmdb_id,tt2929890,L'homme qu'on aimait trop,2014,P046
+56,imdb_id+tmdb_id,tt2929890,In the name of my daughter,2014,S146
+57,imdb_id+tmdb_id+title+year,tt3686230,Στοργή στο λαό,TV M,P084
+57,imdb_id+tmdb_id+title+year,tt3686230,Στοργή στο λαό,TV M,S076
+58,imdb_id+tmdb_id,tt0097965,New York Stories 1,1989,P088
+58,imdb_id+tmdb_id,tt0097965,New York Stories 2,1989,P089
+58,imdb_id+tmdb_id,tt0097965,New York Stories 3,1989,P090
+59,imdb_id+tmdb_id+title+year,tt2119532,Hacksaw Ridge,2016,P170
+59,imdb_id+tmdb_id+title+year,tt2119532,Hacksaw Ridge,2016,S268
+60,imdb_id+tmdb_id,tt10288566,Druk,2020,P263
+60,imdb_id+tmdb_id,tt10288566,Another round (Druk),2020,S231
+61,imdb_id,tt0066449,There is a Girl in My Soup,1970,P280
+61,imdb_id,tt0066449,There's a Girl in My Soup,1970,T058
+62,imdb_id+tmdb_id+title+year,tt5825380,Wonder Wheel,2017,R025
+62,imdb_id+tmdb_id+title+year,tt5825380,Wonder Wheel,2017,S167a
+63,imdb_id+tmdb_id,tt10384744,La odisea de los giles,2019,R051
+63,imdb_id+tmdb_id,tt10384744,HEROIC LOSERS    -   La odisea de los giles,2019,T118
+64,imdb_id+tmdb_id+title+year,tt0055935,Rififi à Tokyo,1963,R060
+64,imdb_id+tmdb_id+title+year,tt0055935,Rififi A Tokyo,1963,T119
+65,imdb_id+tmdb_id,tt0074811,Le locataire,1976,R064
+65,imdb_id+tmdb_id,tt0074811,Le locataire - The tenant,1976,T066
+66,imdb_id+title+year,tt0054135,Ocean's Eleven (1960),1960,R068
+66,imdb_id+title+year,tt0054135,Ocean's Eleven (1960),1960,T055
+67,imdb_id+tmdb_id+title+year,tt0029870,Angels with Dirty Faces,1938,R083
+67,imdb_id+tmdb_id+title+year,tt0029870,Angels with Dirty Faces,1938,T292
+68,imdb_id+tmdb_id+title+year,tt5304464,Happy end,2017,R113
+68,imdb_id+tmdb_id+title+year,tt5304464,Happy end,2017,R113b
+69,imdb_id+title+year,tt0478087,21 (Twenty one),2008,R234
+69,imdb_id+title+year,tt0478087,21 Twenty one,2008,T093
+70,imdb_id+tmdb_id+title+year,tt6212478,American Animals,2018,R241
+70,imdb_id+tmdb_id+title+year,tt6212478,American Animals,2018,S003
+71,imdb_id+title+year,tt7264116,Candelaria,2017,R242
+71,imdb_id+title+year,tt7264116,Candelaria,2017,S004
+72,imdb_id+tmdb_id+title+year,tt5153236,Hampstead,2017,R243
+72,imdb_id+tmdb_id+title+year,tt5153236,Hampstead,2017,S008
+73,imdb_id,tt3686990,Camino a La Paz,2015,R245
+73,imdb_id,tt3686990,Camino a La Paz - The Road to La Paz,2015,S015
+74,imdb_id+tmdb_id,tt0056636,Un singe en hiver,1962,R246
+74,imdb_id+tmdb_id,tt0056636,Un singe en hiver - A Monkey in Winter,1962,S016
+75,imdb_id+tmdb_id+title+year,tt0181536,Finding Forrester,2000,R250
+75,imdb_id+tmdb_id+title+year,tt0181536,Finding Forrester,2000,S007
+76,imdb_id+tmdb_id+title+year,tt0090110,Sweet Dreams,1985,R251
+76,imdb_id+tmdb_id+title+year,tt0090110,Sweet Dreams,1985,S012
+77,imdb_id+tmdb_id,tt0047327,"Pane, amore e gelosia",1954,R252
+77,imdb_id+tmdb_id,tt0047327,"Pane, amore e gelosia - Frisky",1954,T172
+78,imdb_id,tt1216487,Girl with the dragon tattoo 2 (Svensk),2009,R262
+78,imdb_id,tt1216487,Millenium 2      Flickan som lekte med elden,2009,T290
+79,imdb_id+tmdb_id+title+year,tt1285016,The Social Network,2010,R282
+79,imdb_id+tmdb_id+title+year,tt1285016,The Social Network,2010,T233
+80,imdb_id,tt0061647,Triple Cross,1966,S085
+80,imdb_id,tt0061647,Triple Cross,1967,T330
+81,imdb_id+tmdb_id,tt0112682,La cité des enfants perdus,1995,S128
+81,imdb_id+tmdb_id,tt0112682,La cité des enfants perdus,1995,T111
+81,imdb_id+tmdb_id,tt0112682,The City of Lost Children,1995,U060
+82,imdb_id+title+year,tt0105513,Τα χρόνια της μεγάλης ζέστης,1991,S133
+82,imdb_id+title+year,tt0105513,Τα χρόνια της μεγάλης ζέστης,1991,T219
+83,imdb_id+tmdb_id+title+year,tt3544082,45 Years,2015,S169
+83,imdb_id+tmdb_id+title+year,tt3544082,45 Years,2015,S229
+84,imdb_id+tmdb_id+title+year,tt0247196,Before Night Falls,2000,S172
+84,imdb_id+tmdb_id+title+year,tt0247196,Before Night Falls,2000,S233
+85,imdb_id+tmdb_id,tt7064498,Le retour du héros,2018,S192
+85,imdb_id+tmdb_id,tt7064498,Le retour du héros (Return of the Hero),2018,S235
+86,imdb_id+tmdb_id+title+year,tt1340107,Hævnen (In a Better World),2010,S207
+86,imdb_id+tmdb_id+title+year,tt1340107,Hævnen      -   In A Better World,2010,S269
+87,imdb_id+tmdb_id+title+year,tt4058500,Un homme idéal,2015,S243
+87,imdb_id+tmdb_id+title+year,tt4058500,Un homme idéal,2015,T100
+88,imdb_id+tmdb_id+title+year,tt0048380,Mister Roberts,1955,S249
+88,imdb_id+tmdb_id+title+year,tt0048380,Mister Roberts,1955,T007
+89,imdb_id+tmdb_id+title+year,tt0107653,Naked,1993,T033
+89,imdb_id+tmdb_id+title+year,tt0107653,Naked,1993,T349
+90,imdb_id+tmdb_id+title+year,tt0042301,Il cammino della speranza,1950,T116
+90,imdb_id+tmdb_id+title+year,tt0042301,Il Cammino della Speranza,1950,T294
+91,imdb_id+tmdb_id+title+year,tt0073626,Revolver,1973,T215
+91,imdb_id+tmdb_id+title+year,tt0073626,Revolver,1973,T300
+92,imdb_id+tmdb_id+title+year,tt0097223,Time of the Gypsies,1988,X105
+92,imdb_id+tmdb_id+title+year,tt0097223,Time of the Gypsies,1988,X105a
+93,imdb_id+tmdb_id+title+year,tt0070464,O lucky man!,1973,Z017
+93,imdb_id+tmdb_id+title+year,tt0070464,O lucky man!,1973,Z017b
+94,imdb_id+tmdb_id,tt0068161,The Dawns Here Are Quiet,1972,Z019
+94,imdb_id+tmdb_id,tt0068161,The Dawns Here Are Quiet (Spanish subs),1971,Z019a
+94,imdb_id+tmdb_id,tt0068161,The Dawns Here Are Quiet (GR TV),1971,Z019b
+95,imdb_id,tt0054803,9 dney odnogo goda,1962,Z032
+95,imdb_id,tt0054803,Nine days of one year,1966,Z032
+96,imdb_id+tmdb_id,tt0076446,Mekhanicheskogo pianino,1977,Z033
+96,imdb_id+tmdb_id,tt0076446,An unfinished piece for mechanical piano,1977,Z033a
