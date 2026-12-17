@@ -578,6 +578,11 @@ All actions rewrite both JSON files minified once at the end. Duplicate `imdb_id
 block `add` before writing. The workflow commit message is
 `<action> movie via UI: <imdb_id>`.
 
+A macOS AppleScript helper ([`applescript/manage_films.applescript`](../applescript/manage_films.applescript))
+triggers this workflow via `workflow_dispatch`, polls run completion, and on failure fetches the
+failed job's log from `/actions/jobs/{job_id}/logs` using a custom `urllib.request.HTTPRedirectHandler`
+that strips `Authorization` and `Accept` headers before following GitHub's 302 redirect to Azure Blob Storage.
+
 ---
 
 ## 6. Technology Decisions
@@ -602,6 +607,8 @@ Film-O-List/
 ├── .github/
 │   └── workflows/
 │       └── manage_movie.yml     # add/modify/delete workflow_dispatch
+├── applescript/
+│   └── manage_films.applescript # macOS launcher for manage_movie.yml with failure log viewer
 ├── .gitignore
 ├── requirements.txt             # local dependencies
 ├── docs/
