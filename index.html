@@ -30,6 +30,10 @@
                 <span class="grid-size-icon" aria-hidden="true">🕒</span>
                 <span>Πρόσφατα</span>
             </button>
+            <button type="button" id="exportExcelBtn" class="grid-size-toggle export-excel-btn" aria-label="Εξαγωγή όλων των ταινιών σε αρχείο Excel" title="Εξαγωγή όλων των ταινιών σε Excel (.xlsx)" disabled>
+                <span class="grid-size-icon" aria-hidden="true">📊</span>
+                <span>Εξαγωγή Excel</span>
+            </button>
             <div class="stats" id="statsDisplay">Φόρτωση...</div>
         </div>
         
@@ -63,7 +67,8 @@
         </div>
     </div>
 
-    <!-- Σύνδεση με το αρχείο JS -->
+    <!-- Σύνδεση με τα αρχεία JS -->
+    <script src="src/js/export_xlsx.js"></script>
     <script src="src/js/app.js"></script>
 </body>
 </html> 

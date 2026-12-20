@@ -357,7 +357,8 @@ Paths inside `add/` must be resolved relative to the document, e.g.
 | `src/js/data.js` | Fetch + validate `movies_lite.json`; in-memory cache; optional localStorage cache with version key. |
 | `src/js/filters.js` | Normalise text, tokenise search, apply tag and text predicates. |
 | `src/js/render.js` | Build cards with `DocumentFragment`; lazy-load posters; fallback poster. |
-| `src/js/app.js` | Bootstrap, event wiring, grid-size toggle, URL state, debounced search, result counts, lazy synopsis loading. |
+| `src/js/export_xlsx.js` | Zero-dependency OOXML (`.xlsx`) workbook generator (ZIP STORE + CRC-32 + worksheet/styles XML) for exporting the full movie catalogue. |
+| `src/js/app.js` | Bootstrap, event wiring, grid-size toggle, Excel export trigger, URL state, debounced search, result counts, lazy synopsis loading. |
 
 ### 4.4 Data flow
 
@@ -415,6 +416,12 @@ few interactions.
 * **Branding:** the header uses `src/images/logo.png` and links it to `./`, so clicking the logo performs a full
   navigation that drops the query string and clears the search. The page favicon and Apple touch icon
   are loaded from `src/images/favicon.png`.
+* **Excel export:** the header “Εξαγωγή Excel” button (`#exportExcelBtn`) generates a native `.xlsx`
+  file (`Film-O-List_YYYY-MM-DD.xlsx`) entirely client-side via `src/js/export_xlsx.js` (no third-party
+  scripts), containing the entire catalogue sorted naturally by `shelf_id` with columns: `List No.`,
+  `Title`, `Director`, `Greek Title`, `Actors`, `Year`, `Duration (min)`, `Genres`, `Subgenres`,
+  `Tags`, `IMDb ID`, `IMDb URL`, `TMDB ID`, and `Date Added`, plus a frozen styled header row and
+  auto-filter.
 * **Accessibility:** keyboard-operable filters, visible focus rings, `alt` text, `aria-pressed` on
   toggles, sufficient contrast.
 * **Performance:** `loading="lazy"` and `decoding="async"` on posters; one initial JSON request (the
@@ -632,7 +639,7 @@ Film-O-List/
 ├── src/
 │   ├── css/                     # frontend styles
 │   ├── images/                  # frontend image assets (logo.png, favicon.png)
-│   └── js/                      # frontend logic
+│   └── js/                      # frontend logic (app.js, export_xlsx.js)
 ├── data/
 │   ├── all_movies.xlsx          # private source workbook (local)
 │   ├── movies_lite.json         # generated catalogue, minified (committed)

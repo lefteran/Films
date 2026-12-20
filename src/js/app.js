@@ -19,6 +19,7 @@ const modalBody = document.getElementById('modalBody');
 const closeModalBtn = document.getElementById('closeModal');
 const gridSizeToggle = document.getElementById('gridSizeToggle');
 const recentToggle = document.getElementById('recentToggle');
+const exportExcelBtn = document.getElementById('exportExcelBtn');
 const genreSelect = document.getElementById('genreSelect');
 
 // Search / ordering helpers
@@ -115,6 +116,9 @@ async function fetchMovies() {
         
         renderTags();
         applyFilters();
+        if (exportExcelBtn) {
+            exportExcelBtn.disabled = false;
+        }
     } catch (error) {
         console.error("Σφάλμα κατά τη φόρτωση του JSON:", error);
         moviesGrid.innerHTML = `<p style="color:red;">Αποτυχία φόρτωσης δεδομένων.</p>`;
@@ -426,6 +430,17 @@ if (recentToggle) {
         sortByRecent = !sortByRecent;
         recentToggle.setAttribute('aria-pressed', String(sortByRecent));
         applyFilters();
+    });
+}
+
+if (exportExcelBtn) {
+    exportExcelBtn.addEventListener('click', () => {
+        if (!moviesData.length || typeof window.exportMoviesToXlsx !== 'function') return;
+        const today = new Date();
+        const yyyy = today.getFullYear();
+        const mm = String(today.getMonth() + 1).padStart(2, '0');
+        const dd = String(today.getDate()).padStart(2, '0');
+        window.exportMoviesToXlsx(moviesData, `Film-O-List_${yyyy}-${mm}-${dd}.xlsx`);
     });
 }
 

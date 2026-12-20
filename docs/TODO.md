@@ -233,7 +233,7 @@ next. Update this file as work lands; see [`architecture.md`](architecture.md) f
 - [x] Add a "Recently Added" button/view to display recently added movies sorted from newest to oldest (`date_added`, with full `YYYY-MM-DDTHH:MM:SS` timestamp in `manage_movie.py`)
 - [ ] Evaluate whether to keep `date_added` in a separate JSON file or continue storing it on entries in `data/movies_lite.json`
 - [x] When a genre is selected from `#genreSelect`, show a removable chip/button next to it with the genre name and an `×` button to clear that genre filter
-- [ ] Add an "Export to Excel" (`.xlsx`) feature for the movie list
+- [x] Add an "Export to Excel" (`.xlsx`) feature for the movie list (header button + zero-dependency Vanilla JS OOXML generator in `src/js/export_xlsx.js`)
 
 ### Data Cleanup & Enrichment Scripts
 - [ ] Audit all existing movies and generate a per-movie report of missing fields (`imdb_id`, `poster_url`, `synopsis`, genres, subgenres), then backfill missing posters and synopses (e.g., *Mission: Impossible*, *Gorillas in the Mist*)

@@ -41,7 +41,7 @@ body {
     align-items: center;
     max-width: 1400px;
     margin: 0 auto;
-    gap: 2rem;
+    gap: 1.25rem;
 }
 
 .logo-link {
@@ -95,6 +95,10 @@ body {
     border-color: var(--accent);
     color: var(--accent);
     background-color: rgba(229, 9, 20, 0.12);
+}
+.grid-size-toggle:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
 }
 .grid-size-icon { font-size: 1.1rem; line-height: 1; }
 
