@@ -131,7 +131,8 @@ next. Update this file as work lands; see [`architecture.md`](architecture.md) f
 ### UI enhancements
 - [x] Render clickable tag badges and a genre dropdown; include tags in normalized search
 - [x] Include List No. (`shelf_id`) and IMDb ID (`imdb_id`) in normalized search
-- [x] Replace the header text logo with `logo.png` and link it to a query-free page reload
+- [x] Replace the header text logo with `src/images/logo.png` and link it to a query-free page reload
+- [x] Move `logo.png` and `favicon.png` into `src/images/`, optimize `favicon.png` (192×192), and wire up the page favicon in `index.html`
 - [x] Persist the search query as `?search=` and restore it on page load
 - [x] Remove `?search=` when the search input is cleared while preserving other parameters
 - [x] Rename the application to Film-O-List in the page title and header

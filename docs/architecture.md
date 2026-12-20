@@ -412,8 +412,9 @@ few interactions.
 * **Result count:** live count, e.g. “123 of 480 films”.
 * **URL state:** search text is mirrored to `?search=`, restored on load, and removed when the input
   is cleared. Tag-filter URL persistence remains planned for `?tags=`.
-* **Branding:** the header uses `logo.png` and links it to `./`, so clicking the logo performs a full
-  navigation that drops the query string and clears the search.
+* **Branding:** the header uses `src/images/logo.png` and links it to `./`, so clicking the logo performs a full
+  navigation that drops the query string and clears the search. The page favicon and Apple touch icon
+  are loaded from `src/images/favicon.png`.
 * **Accessibility:** keyboard-operable filters, visible focus rings, `alt` text, `aria-pressed` on
   toggles, sufficient contrast.
 * **Performance:** `loading="lazy"` and `decoding="async"` on posters; one initial JSON request (the
@@ -624,6 +625,7 @@ Film-O-List/
 │   └── requirements.txt         # dependencies used by GitHub Actions
 ├── src/
 │   ├── css/                     # frontend styles
+│   ├── images/                  # frontend image assets (logo.png, favicon.png)
 │   └── js/                      # frontend logic
 ├── data/
 │   ├── all_movies.xlsx          # private source workbook (local)
