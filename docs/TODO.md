@@ -171,6 +171,7 @@ next. Update this file as work lands; see [`architecture.md`](architecture.md) f
 - [x] Document all three actions and batch behavior in [`architecture.md`](architecture.md) §5.10
 - [x] Fix GitHub Actions failure log retrieval in [`applescript/manage_films.applescript`](../applescript/manage_films.applescript) by stripping `Authorization` and `Accept` headers on the 302 redirect to Azure Blob Storage
 - [x] Wrap [`applescript/manage_films.applescript`](../applescript/manage_films.applescript) in `on run ... end run` so exported `.app` bundles stay stateless (preserving macOS Documents permission and not persisting `GITHUB_TOKEN` in `main.scpt`), and parse `~/Documents/Github_projects/Films/.env` safely via Python to strip whitespace/CRLF and normalize `GITHUB_REPO`
+- [x] Add a cancellable macOS progress window (`progress total steps`), live workflow/step notifications, fail-fast HTTP/network error reporting, success+failure job log summaries, and local logging (`~/Library/Logs/Film-O-List.log`) to [`applescript/manage_films.applescript`](../applescript/manage_films.applescript)
 - [ ] Configure repository secrets `TMDB_API_KEY`, `AI_API_KEY`, `AI_BASE_URL`, and `AI_MODEL`
 - [ ] Test add, modify, and delete through the workflow and verify each commit
 
