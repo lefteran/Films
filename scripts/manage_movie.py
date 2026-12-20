@@ -191,7 +191,14 @@ def translate_overview(english_overview):
 
 
 def add_movie(session, tmdb_api_key, movies, synopses, imdb_id, list_no):
+    normalized_list_no = str(list_no).strip().lower()
     for existing in movies:
+        existing_shelf = str(existing.get("shelf_id") or "").strip().lower()
+        if normalized_list_no and existing_shelf == normalized_list_no:
+            sys.exit(
+                f"Υπάρχει ήδη ταινία με αυτόν τον αριθμό λίστας ({list_no}): "
+                f"{existing.get('greek_title') or existing.get('original_title')}."
+            )
         if existing.get("imdb_id") == imdb_id:
             sys.exit(
                 f"Movie already exists: {existing.get('greek_title') or existing.get('original_title')} "

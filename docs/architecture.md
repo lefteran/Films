@@ -582,9 +582,10 @@ Action behavior:
 - **delete:** find the movie by `imdb_id`, remove it from the catalogue, and remove the synopsis entry
   for its `shelf_id`.
 
-All actions rewrite both JSON files minified once at the end. Duplicate `imdb_id`/`tmdb_id` records
-block `add` before writing. The workflow commit message is
-`<action> movie via UI: <imdb_id>`.
+All actions rewrite both JSON files minified once at the end. Duplicate `imdb_id`, `tmdb_id`, or
+`shelf_id` (`list_no`) records block `add` before writing (and the AppleScript launcher also checks
+for duplicate `shelf_id` values before dispatching, notifying the user in Greek). The workflow
+commit message is `<action> movie via UI: <imdb_id>`.
 
 A macOS AppleScript helper ([`applescript/manage_films.applescript`](../applescript/manage_films.applescript))
 reads `GITHUB_TOKEN` and `GITHUB_REPO` from `~/Documents/Github_projects/Films/.env` using a Python
