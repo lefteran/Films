@@ -170,6 +170,7 @@ next. Update this file as work lands; see [`architecture.md`](architecture.md) f
 - [x] Update the commit message to `<action> movie via UI: <imdb_id>`
 - [x] Document all three actions and batch behavior in [`architecture.md`](architecture.md) §5.10
 - [x] Fix GitHub Actions failure log retrieval in [`applescript/manage_films.applescript`](../applescript/manage_films.applescript) by stripping `Authorization` and `Accept` headers on the 302 redirect to Azure Blob Storage
+- [x] Wrap [`applescript/manage_films.applescript`](../applescript/manage_films.applescript) in `on run ... end run` so exported `.app` bundles stay stateless (preserving macOS Documents permission and not persisting `GITHUB_TOKEN` in `main.scpt`), and parse `~/Documents/Github_projects/Films/.env` safely via Python to strip whitespace/CRLF and normalize `GITHUB_REPO`
 - [ ] Configure repository secrets `TMDB_API_KEY`, `AI_API_KEY`, `AI_BASE_URL`, and `AI_MODEL`
 - [ ] Test add, modify, and delete through the workflow and verify each commit
 

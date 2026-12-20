@@ -580,9 +580,15 @@ block `add` before writing. The workflow commit message is
 `<action> movie via UI: <imdb_id>`.
 
 A macOS AppleScript helper ([`applescript/manage_films.applescript`](../applescript/manage_films.applescript))
-triggers this workflow via `workflow_dispatch`, polls run completion, and on failure fetches the
-failed job's log from `/actions/jobs/{job_id}/logs` using a custom `urllib.request.HTTPRedirectHandler`
-that strips `Authorization` and `Accept` headers before following GitHub's 302 redirect to Azure Blob Storage.
+reads `GITHUB_TOKEN` and `GITHUB_REPO` from `~/Documents/Github_projects/Films/.env` using a Python
+`.env` parser that strips whitespace/CRLF and normalizes `GITHUB_REPO`. The entire script is wrapped
+in `on run ... end run` so all variables stay local and AppleScript does not rewrite `main.scpt`
+inside an exported `.app` bundle on exit (which would otherwise invalidate its code signature,
+re-trigger macOS `Documents` permission prompts, and persist the token on disk). The script triggers
+`manage_movie.yml` via `workflow_dispatch`, polls run completion, and on failure fetches the failed
+job's log from `/actions/jobs/{job_id}/logs` using a custom `urllib.request.HTTPRedirectHandler`
+that strips `Authorization` and `Accept` headers before following GitHub's 302 redirect to Azure
+Blob Storage.
 
 ---
 
